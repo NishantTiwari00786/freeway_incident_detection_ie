@@ -21,7 +21,7 @@ freeway network (I-10, I-15, I-215, SR-60 and SR-91, Caltrans District 8), using
 | Can impact be predicted early? | No. Fifteen minutes after onset, no model beats the median for duration, and the backup already visible is the best estimate of its final length. |
 | Do rain and rush hour make crashes worse? | Rain doubles the crash rate but does not make crashes longer. Rush-hour crashes are not longer after controls. |
 
-Full write-up: [final report](reports/final_report.pdf)
+Full write-up: [final report](https://docs.google.com/document/d/1ykad-QYK347gVyVaLi6N926GjphR0N7AqRja2s2mrss/edit?usp=sharing)
 
 ## Data
 
