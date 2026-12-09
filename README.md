@@ -21,9 +21,12 @@ freeway network (I-10, I-15, I-215, SR-60 and SR-91, Caltrans District 8), using
 | Can impact be predicted early? | No. Fifteen minutes after onset, no model beats the median for duration, and the backup already visible is the best estimate of its final length. |
 | Do rain and rush hour make crashes worse? | Rain doubles the crash rate but does not make crashes longer. Rush-hour crashes are not longer after controls. |
 
-Full write-up: [final report](https://docs.google.com/document/d/1ykad-QYK347gVyVaLi6N926GjphR0N7AqRja2s2mrss/edit?usp=sharing)
+## Project links
 
-Interactive results: [dashboard](#dashboard) (runs locally)
+- **Final report:** [Google Doc](https://docs.google.com/document/d/1ykad-QYK347gVyVaLi6N926GjphR0N7AqRja2s2mrss/edit?usp=sharing)
+- **Presentation slides:** [Google Slides](https://docs.google.com/presentation/d/1MG4qA3ad2wuPTfAQPkHKT-t-etWqEkJm/edit?usp=sharing)
+- **Presentation video:** [Watch on YouTube](https://youtu.be/VkT8VfHrKoQ)
+- **Interactive dashboard:** [how to run it](#dashboard)
 
 ## Data
 
@@ -31,6 +34,7 @@ The data is not included in the repo (about 100 million rows). Download it from:
 
 - **PeMS Data Clearinghouse** ([pems.dot.ca.gov](https://pems.dot.ca.gov/)): District 8 station 5-minute files, station metadata, and the CHP incident log
 - **NOAA Local Climatological Data** ([ncei.noaa.gov](https://www.ncei.noaa.gov/cdo-web/)): Ontario, Riverside Municipal, March AFB and Palm Springs airports
+
 
 `organize_downloads.sh` moves the downloads into `data/raw/`.
 
