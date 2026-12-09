@@ -5,6 +5,7 @@ matplotlib
 jupyter
 scikit-learn
 statsmodels
-torchstatsmodels
 torch
-scikit-learn
+streamlit
+plotly
+ 

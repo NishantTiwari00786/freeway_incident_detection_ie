@@ -21,7 +21,9 @@ freeway network (I-10, I-15, I-215, SR-60 and SR-91, Caltrans District 8), using
 | Can impact be predicted early? | No. Fifteen minutes after onset, no model beats the median for duration, and the backup already visible is the best estimate of its final length. |
 | Do rain and rush hour make crashes worse? | Rain doubles the crash rate but does not make crashes longer. Rush-hour crashes are not longer after controls. |
 
-Full write-up: [final report](reports/final_report.pdf)
+Full write-up: [final report](https://docs.google.com/document/d/1ykad-QYK347gVyVaLi6N926GjphR0N7AqRja2s2mrss/edit?usp=sharing)
+
+Interactive results: [dashboard](#dashboard) (runs locally)
 
 ## Data
 
@@ -63,14 +65,33 @@ Run every script from the project root: `python src/<script>.py`.
 | 13 | `false_alarms.py` | Runs the slowdown rule network-wide and matches it to CHP |
 | 14 | `impact_model.py` | Predicts duration and backup 15 minutes after onset |
 | 15 | `make_figures.py`, `crash_heatmap.py` | Report figures |
+| 16 | `dashboard.py` | Interactive dashboard (see below) |
 
 Every result is scored on real sensor readings only (about half of PeMS readings are imputed), with a time-based
 split: train October to June, validate on June where tuning is needed, test July to September.
 
+## Dashboard
+
+An interactive Streamlit dashboard walks through the results hypothesis by hypothesis. It runs locally on the
+processed data, after the steps above:
+
+```
+streamlit run src/dashboard.py
+```
+
+| Page | What it shows |
+| --- | --- |
+| Overview | Headline numbers, the crash funnel (CHP crash to measured impact), crash density map, verdicts for H1 to H5 |
+| Crash replay | Pick any detected crash: speed heatmap, sensor map, and an animated replay of the backup growing and clearing |
+| H1 Detection | Sensor onset vs CHP report time, duration and backup distributions, false alarms network-wide |
+| H2 Spatial models | Kalman filter and forecasting results, overall and during crashes (plus H4 impact prediction) |
+| H3 Fragility | Fragility factor of every 2-mile segment on a map, with 95% intervals and road-feature effects |
+| H5 Conditions | Rain vs dry and peak vs off-peak crashes |
+
 ## Repository layout
 
 ```
-src/        scripts, in the run order above
+src/        scripts, in the run order above, and the dashboard
 figures/    report figures
 reports/    proposal, progress reports and final report
 data/       raw and processed data (not committed)
